@@ -263,7 +263,7 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <span>©️ <span id="year">2026</span> Ventsharm. All rights reserved.</span>
+      <span>©️ <span id="year">2027</span> Ventsharm. All rights reserved.</span>
       <span>Made for book lovers · <a href="#top">Back to top ↑</a></span>
     </div>
   </footer>
@@ -282,7 +282,7 @@
 
   <script>
     'use strict';
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent = Math.max(2027, new Date().getFullYear());
     const dialog = document.getElementById('gallery-dialog');
     const fullPhoto = document.getElementById('full-photo');
     const photoCaption = document.getElementById('photo-caption');
